@@ -1,0 +1,63 @@
+{
+  "three qubits": {
+    "(a) odd part, all psi = 0": -0.018363045137632983,
+    "(a) the same, mean over the four common shifts": -1.3877787807814457e-17,
+    "(a) odd part, uniform phases, laboratory error 0.01 rad about x": 0.005804652290771508,
+    "(a) prediction 2 even lam / theta": 0.005836106873658728,
+    "(b) leakage, uniform phases, change by a walk, no laboratory error": -6.700179769603715e-17,
+    "(b) the same with a laboratory error of 0.05 rad": -7.994900498029553e-17,
+    "(c) change of the over-rotation effect by a walk": 9.516197353929913e-17,
+    "(c) size of the over-rotation effect": 0.006379302374807783
+  },
+  "stored counts": {
+    "odd part of L, n = 8, all groups": 0.002685546875,
+    "odd part, one member per group (shift 0, pi/2, pi, 3 pi/2), mean and 95% t interval": [
+      [
+        -0.00927734375,
+        -0.03232128377192908,
+        0.013766596271929079
+      ],
+      [
+        0.00048828125,
+        -0.024977286348109373,
+        0.025953848848109373
+      ],
+      [
+        0.00390625,
+        -0.014543334405181973,
+        0.022355834405181973
+      ],
+      [
+        0.015625,
+        -0.006885926104900537,
+        0.03813592610490053
+      ]
+    ],
+    "rotation about x that does not follow the frame, rad per step": 0.0008445297504798465,
+    "the same, CI95": [
+      -0.0012815786913633093,
+      0.0028510337093966263
+    ],
+    "walk-only difference of L, n = 16, mean and 95% t interval": [
+      0.3597412109375,
+      0.3366872514995782,
+      0.3827951703754218
+    ],
+    "eps_ch at least, one-sided 95% t limit": 0.0750881907348023,
+    "the same, charged state part 0.05": 0.06935766310129013,
+    "exact ideal ratios of the second-order response at v = 1.6 and 6.4": {
+      "L": [
+        0.27444252748723147,
+        0.13579064313747835
+      ],
+      "ms": [
+        0.2513019697711718,
+        0.12282292311870098
+      ],
+      "zz": [
+        0.20112103204846535,
+        0.10076893430198142
+      ]
+    }
+  }
+}

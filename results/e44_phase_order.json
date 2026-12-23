@@ -1,0 +1,1566 @@
+{
+  "rules": {
+    "W1 reproduction of E41": true,
+    "W2 formulas of the example": true,
+    "W3 item 1 for every order": true,
+    "W4 alternating size and theta = pi": false,
+    "W5 largest error over theta": true,
+    "W6 range of the angle": false,
+    "W7 without the offset": true,
+    "W8 smallest error over n": true,
+    "W9 order, not length": true
+  },
+  "gate": {
+    "no control": 0.0,
+    "0 pi with offset": 7.0464467594177904e-15,
+    "uniform": 0.0,
+    "part 5, 0 pi with offset": 0.0
+  },
+  "part 1": {
+    "d / g of the static error": 0.14501005461060598,
+    "uniform": 0.010855548016036175,
+    "alternating size": {
+      "starting with the larger size": {
+        "none": 0.22050940881328054,
+        "0 pi": 0.015105707458050302,
+        "0 pi pi 0": 0.0003225128479147587,
+        "0 pi, offset": 0.0014797222888659806,
+        "0 pi pi 0, offset": 0.00038805324931541377,
+        "0 pi 0 pi, offset": 0.0028763188742140624,
+        "uniform": 0.011538680343481907
+      },
+      "starting with the smaller size": {
+        "none": 0.22033150340224023,
+        "0 pi": 0.014932310610073978,
+        "0 pi pi 0": 0.00034580559285063764,
+        "0 pi, offset": 0.001467436745597747,
+        "0 pi pi 0, offset": 0.0003867767383637749,
+        "0 pi 0 pi, offset": 0.0028451357717827613,
+        "uniform": 0.011520810592286363
+      }
+    },
+    "laws": {
+      "none": {
+        "static": 0.22041270657871428,
+        "theta = pi": 0.00030079667187607353,
+        "largest": 0.22041270657871428,
+        "largest at |theta|/pi": 0.0,
+        "average over theta": 0.01095731396878157
+      },
+      "0 pi": {
+        "static": 0.00030079667187607353,
+        "theta = pi": 0.2204127065787142,
+        "largest": 0.2204127065787142,
+        "largest at |theta|/pi": 1.0,
+        "average over theta": 0.010957313968781574
+      },
+      "0 pi pi 0": {
+        "static": 0.0002768912628974327,
+        "theta = pi": 0.0009395160332714131,
+        "largest": 0.11489701852097114,
+        "largest at |theta|/pi": 0.501302083333333,
+        "average over theta": 0.011219650032993647
+      },
+      "0 pi, offset": {
+        "static": 0.000355381053256997,
+        "theta = pi": 0.021483006791729667,
+        "largest": 0.021483006791729667,
+        "largest at |theta|/pi": 1.0,
+        "average over theta": 0.01085199017891384
+      },
+      "0 pi pi 0, offset": {
+        "static": 0.00029758703667724597,
+        "theta = pi": 0.001443369654960986,
+        "largest": 0.024825779858921995,
+        "largest at |theta|/pi": 0.606770833333333,
+        "average over theta": 0.010904527871501637
+      },
+      "0 pi 0 pi, offset": {
+        "static": 0.00041406045563206393,
+        "theta = pi": 0.041687048690875146,
+        "largest": 0.041687048690875146,
+        "largest at |theta|/pi": 1.0,
+        "average over theta": 0.01082911717450732
+      }
+    },
+    "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+      0.234375,
+      0.7473958333333335
+    ],
+    "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+      0.36588541666666674,
+      0.826822916666667
+    ],
+    "with offset, 0 pi not below uniform for |theta|/pi in": [
+      0.5,
+      1.0
+    ],
+    "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+      0.39453125,
+      0.61328125
+    ],
+    "largest, 0 pi pi 0 over 0 pi, with offset": 1.1556008011168715,
+    "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.06718657536879992,
+    "static, 0 pi pi 0 over 0 pi, with offset": 0.8373745137787163,
+    "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+      "starting with the larger size": 0.262247350219214,
+      "starting with the smaller size": 0.26357302249932746
+    },
+    "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.9404662063842688,
+    "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+      "starting with the larger size": 1.9438234429910466,
+      "starting with the smaller size": 1.9388472997681552
+    },
+    "largest without offset, 0 pi pi 0 over uniform": 10.584174870880904,
+    "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+  },
+  "part 2": {
+    "n = 8, kappa = 0.003": {
+      "d / g of the static error": 0.5494421748942164,
+      "uniform": 0.00024239987115440607,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.001342492358684364,
+          "0 pi": 0.00011356168268167721,
+          "0 pi pi 0": 6.919674534003194e-05,
+          "0 pi, offset": 7.465218185134227e-05,
+          "0 pi pi 0, offset": 7.102663602627526e-05,
+          "0 pi 0 pi, offset": 7.961573240140721e-05,
+          "uniform": 0.00026243296577134576
+        },
+        "starting with the smaller size": {
+          "none": 0.0013123892562672953,
+          "0 pi": 8.355062529013369e-05,
+          "0 pi pi 0": 6.857529860365726e-05,
+          "0 pi, offset": 6.456095544223922e-05,
+          "0 pi pi 0, offset": 6.956371014096225e-05,
+          "0 pi 0 pi, offset": 6.077464141386638e-05,
+          "uniform": 0.0002526807578869877
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.0013265123421516453,
+          "theta = pi": 3.3731182491440754e-05,
+          "largest": 0.0013265123421516453,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.0002537099116177686
+        },
+        "0 pi": {
+          "static": 3.3731182491440754e-05,
+          "theta = pi": 0.0013265123421516455,
+          "largest": 0.0013265123421516455,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0002537099116177707
+        },
+        "0 pi pi 0": {
+          "static": 6.126111385084784e-05,
+          "theta = pi": 0.00012643786990315892,
+          "largest": 0.0006858393426690426,
+          "largest at |theta|/pi": 0.5260416666666665,
+          "average over theta": 0.00025175020754646013
+        },
+        "0 pi, offset": {
+          "static": 4.897613579109754e-05,
+          "theta = pi": 0.0004538342401021601,
+          "largest": 0.0004538342401021601,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.00024526321446042854
+        },
+        "0 pi pi 0, offset": {
+          "static": 6.16239930433262e-05,
+          "theta = pi": 0.00014538867344678134,
+          "largest": 0.00045272093982137967,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.0002465775671550739
+        },
+        "0 pi 0 pi, offset": {
+          "static": 3.634654203486322e-05,
+          "theta = pi": 0.0007737075447171173,
+          "largest": 0.0007737075447171173,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0002476693561650236
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.729166666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.84375
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.359375,
+        0.6770833333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 0.997546901087653,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.32035633409690223,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.2582453075958615,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.951434161264212,
+        "starting with the smaller size": 1.0774888578468893
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.7048240885107133,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.0664890218473326,
+        "starting with the smaller size": 0.9413528811270406
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 2.8293717294600804,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 8, kappa = 0.01": {
+      "d / g of the static error": 0.5494421748942164,
+      "uniform": 0.002689369433474693,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.014840315790082523,
+          "0 pi": 0.0012613577744900054,
+          "0 pi pi 0": 0.0007685962495208955,
+          "0 pi, offset": 0.0008292171839496749,
+          "0 pi pi 0, offset": 0.0007889270865135273,
+          "0 pi 0 pi, offset": 0.0008843290199690421,
+          "uniform": 0.0029114435491399858
+        },
+        "starting with the smaller size": {
+          "none": 0.014508039878041324,
+          "0 pi": 0.0009280457036077397,
+          "0 pi pi 0": 0.0007617089319541055,
+          "0 pi, offset": 0.0007171348310204034,
+          "0 pi pi 0, offset": 0.000772708444957988,
+          "0 pi 0 pi, offset": 0.0006750766572328015,
+          "uniform": 0.002803384043356201
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.01466398378834493,
+          "theta = pi": 0.00037475024620006357,
+          "largest": 0.01466398378834493,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.0028101738394553217
+        },
+        "0 pi": {
+          "static": 0.0003747502462000636,
+          "theta = pi": 0.014663983788344928,
+          "largest": 0.014663983788344928,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0028101738394553186
+        },
+        "0 pi pi 0": {
+          "static": 0.0006804951826019669,
+          "theta = pi": 0.0014035757217545665,
+          "largest": 0.007600080695140172,
+          "largest at |theta|/pi": 0.5208333333333335,
+          "average over theta": 0.0027923573208745085
+        },
+        "0 pi, offset": {
+          "static": 0.0005440827323069761,
+          "theta = pi": 0.005029665074216028,
+          "largest": 0.005029665074216028,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0027200821477421588
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.0006845350214906131,
+          "theta = pi": 0.0016138753226852135,
+          "largest": 0.005018223465603813,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.002735185452702253
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.00040380986530006487,
+          "theta = pi": 0.00856129338937839,
+          "largest": 0.00856129338937839,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.002744802144996826
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.729166666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.84375
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.359375,
+        0.6770833333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 0.9977251748489439,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.32087133017237085,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.2581450960373295,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.9514118879637294,
+        "starting with the smaller size": 1.0774939544611288
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.7021597388793994,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.0664624866514005,
+        "starting with the smaller size": 0.9413524877493988
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 2.825971248331171,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 8, kappa = 0.03": {
+      "d / g of the static error": 0.5494421748942164,
+      "uniform": 0.02390238705973021,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.12773256736564081,
+          "0 pi": 0.011317575853189125,
+          "0 pi pi 0": 0.0068971327529134836,
+          "0 pi, offset": 0.007443094345034734,
+          "0 pi pi 0, offset": 0.0070800117149004286,
+          "0 pi 0 pi, offset": 0.007936046925474873,
+          "uniform": 0.025857860877605044
+        },
+        "starting with the smaller size": {
+          "none": 0.12489731953845287,
+          "0 pi": 0.008329147804009781,
+          "0 pi pi 0": 0.00683650968055914,
+          "0 pi, offset": 0.006437699802021336,
+          "0 pi pi 0, offset": 0.006936866791265445,
+          "0 pi 0 pi, offset": 0.006060124804904404,
+          "uniform": 0.024904097342270563
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.1262258600766662,
+          "theta = pi": 0.003369534137250347,
+          "largest": 0.1262258600766662,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.02461879826738266
+        },
+        "0 pi": {
+          "static": 0.003369534137250347,
+          "theta = pi": 0.1262258600766662,
+          "largest": 0.1262258600766662,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.024618798267382665
+        },
+        "0 pi pi 0": {
+          "static": 0.006109935519145655,
+          "theta = pi": 0.012530719091459561,
+          "largest": 0.06683207353541105,
+          "largest at |theta|/pi": 0.520833333333333,
+          "average over theta": 0.02475570232763591
+        },
+        "0 pi, offset": {
+          "static": 0.004889113156013258,
+          "theta = pi": 0.044265197050246556,
+          "largest": 0.044265197050246556,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0240878526732733
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.006146915850527349,
+          "theta = pi": 0.014402804418620884,
+          "largest": 0.04423067167558867,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.02426107084689554
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.00363107583896621,
+          "theta = pi": 0.074331258759333,
+          "largest": 0.074331258759333,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.024157386649412457
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.729166666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.84375
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.359375,
+        0.6770833333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 0.9992200334131869,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.3253753598401899,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.2572660223597165,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.9512188596162943,
+        "starting with the smaller size": 1.0775380966175805
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.6792257509880208,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.0662295219687743,
+        "starting with the smaller size": 0.9413493936144117
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 2.7960418082262195,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 16, kappa = 0.003": {
+      "d / g of the static error": 0.286684925795472,
+      "uniform": 0.0004899287693527347,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.005363831377007964,
+          "0 pi": 0.00035763120286395954,
+          "0 pi pi 0": 3.150106104152348e-05,
+          "0 pi, offset": 8.721704388085357e-05,
+          "0 pi pi 0, offset": 4.556631380126882e-05,
+          "0 pi 0 pi, offset": 0.0001386755649580582,
+          "uniform": 0.0005211580461367543
+        },
+        "starting with the smaller size": {
+          "none": 0.0053453811966295475,
+          "0 pi": 0.0003392904084358404,
+          "0 pi pi 0": 3.974060289971538e-05,
+          "0 pi, offset": 8.625776372290519e-05,
+          "0 pi pi 0, offset": 5.142007138644651e-05,
+          "0 pi 0 pi, offset": 0.00013406148634977308,
+          "uniform": 0.0005199249410142871
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.005353782072354355,
+          "theta = pi": 2.8188188530262984e-05,
+          "largest": 0.005353782072354355,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.0005149339815547267
+        },
+        "0 pi": {
+          "static": 2.8188188530262984e-05,
+          "theta = pi": 0.005353782072354355,
+          "largest": 0.005353782072354355,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0005149339815547267
+        },
+        "0 pi pi 0": {
+          "static": 3.0004173053511516e-05,
+          "theta = pi": 8.983784741233709e-05,
+          "largest": 0.0026967017256951885,
+          "largest at |theta|/pi": 0.5052083333333335,
+          "average over theta": 0.0005133927431293744
+        },
+        "0 pi, offset": {
+          "static": 3.898283042228277e-05,
+          "theta = pi": 0.0009607952882549362,
+          "largest": 0.0009607952882549362,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0004925776271580243
+        },
+        "0 pi pi 0, offset": {
+          "static": 3.9456991531345225e-05,
+          "theta = pi": 0.00014519568501634983,
+          "largest": 0.0010546670414247439,
+          "largest at |theta|/pi": 0.604166666666667,
+          "average over theta": 0.0004967541511704932
+        },
+        "0 pi 0 pi, offset": {
+          "static": 3.854927636995653e-05,
+          "theta = pi": 0.001814854356149783,
+          "largest": 0.001814854356149783,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0004964605887535179
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.7395833333333335
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36458333333333304,
+        0.828125
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.38541666666666674,
+        0.6302083333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.0977021372995117,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.15112031333965473,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.0121633320086327,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.522447354023103,
+        "starting with the smaller size": 0.5961210813629318
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.8889084681566755,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.590005333676542,
+        "starting with the smaller size": 1.554196173928561
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 5.504273058424214,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 16, kappa = 0.01": {
+      "d / g of the static error": 0.286684925795472,
+      "uniform": 0.005428040322695225,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.058458632520140844,
+          "0 pi": 0.00396908773831482,
+          "0 pi pi 0": 0.0003500051731880685,
+          "0 pi, offset": 0.0009686644903863114,
+          "0 pi pi 0, offset": 0.0005062256835686403,
+          "0 pi 0 pi, offset": 0.001539740247285927,
+          "uniform": 0.005773193133255777
+        },
+        "starting with the smaller size": {
+          "none": 0.0582495182978333,
+          "0 pi": 0.0037650606883175694,
+          "0 pi pi 0": 0.0004415327753429918,
+          "0 pi, offset": 0.0009579826196370624,
+          "0 pi pi 0, offset": 0.0005712335295593428,
+          "0 pi 0 pi, offset": 0.001488439956336525,
+          "uniform": 0.005759470892434435
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.05834508265004722,
+          "theta = pi": 0.00031316251678131335,
+          "largest": 0.05834508265004722,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.005654938625644656
+        },
+        "0 pi": {
+          "static": 0.0003131625167813133,
+          "theta = pi": 0.05834508265004727,
+          "largest": 0.05834508265004727,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.005654938625644659
+        },
+        "0 pi pi 0": {
+          "static": 0.0003333804637758864,
+          "theta = pi": 0.000997703457366812,
+          "largest": 0.02967140055616475,
+          "largest at |theta|/pi": 0.505208333333333,
+          "average over theta": 0.0056702140260988035
+        },
+        "0 pi, offset": {
+          "static": 0.0004330860913970218,
+          "theta = pi": 0.01061744537684007,
+          "largest": 0.01061744537684007,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.005450939922978136
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.0004383645465043329,
+          "theta = pi": 0.001612103516239981,
+          "largest": 0.011652656142761342,
+          "largest at |theta|/pi": 0.604166666666667,
+          "average over theta": 0.0054971145368494295
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.0004282582797727327,
+          "theta = pi": 0.01997105875134446,
+          "largest": 0.01997105875134446,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.005480488341328911
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.7395833333333335
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36458333333333304,
+        0.828125
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.38541666666666674,
+        0.6302083333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.0975009269347773,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.1518353482426646,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.0121880042147837,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.5226016733273182,
+        "starting with the smaller size": 0.5962879887901913
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.8809664700425501,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.5895495938659483,
+        "starting with the smaller size": 1.5537233409312057
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 5.46631911190958,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 16, kappa = 0.03": {
+      "d / g of the static error": 0.286684925795472,
+      "uniform": 0.04764955336707348,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.44900399938980917,
+          "0 pi": 0.03536098135687507,
+          "0 pi pi 0": 0.003149554365603348,
+          "0 pi, offset": 0.008685345086355729,
+          "0 pi pi 0, offset": 0.004550749748379733,
+          "0 pi 0 pi, offset": 0.013771166005594474,
+          "uniform": 0.05061566422140578
+        },
+        "starting with the smaller size": {
+          "none": 0.447275608901135,
+          "0 pi": 0.03350619290178388,
+          "0 pi pi 0": 0.003971449553985894,
+          "0 pi, offset": 0.008587389770618434,
+          "0 pi pi 0, offset": 0.0051331466135804,
+          "0 pi 0 pi, offset": 0.013306948910427855,
+          "uniform": 0.05049437642234685
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.4480740075193538,
+          "theta = pi": 0.0028153323868208052,
+          "largest": 0.4480740075193538,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.04626199156598312
+        },
+        "0 pi": {
+          "static": 0.0028153323868205667,
+          "theta = pi": 0.44807400751935367,
+          "largest": 0.44807400751935367,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.04626199156598313
+        },
+        "0 pi pi 0": {
+          "static": 0.003000472980965686,
+          "theta = pi": 0.008940284971075397,
+          "largest": 0.24597331759516888,
+          "largest at |theta|/pi": 0.5052083333333335,
+          "average over theta": 0.04850628905621829
+        },
+        "0 pi, offset": {
+          "static": 0.003893307269348482,
+          "theta = pi": 0.09127176418140077,
+          "largest": 0.09127176418140077,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.04740373609933407
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.003941599917478676,
+          "theta = pi": 0.014415920242847779,
+          "largest": 0.09997190335765418,
+          "largest at |theta|/pi": 0.604166666666667,
+          "average over theta": 0.047804008142513975
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.0038490268051750193,
+          "theta = pi": 0.1658998776140129,
+          "largest": 0.1658998776140129,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.04674404702972559
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.0,
+        0.7395833333333335
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.359375,
+        0.828125
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.38541666666666674,
+        0.6302083333333335
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.0953212557496101,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.15794501587803683,
+      "static, 0 pi pi 0 over 0 pi, with offset": 1.01240401663398,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.5239572755179006,
+        "starting with the smaller size": 0.5977540033344414
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.8176473206356598,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.5855634829326855,
+        "starting with the smaller size": 1.5495918161252316
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 5.162132700390429,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": false
+    },
+    "n = 32, kappa = 0.003": {
+      "d / g of the static error": 0.14501005461060598,
+      "uniform": 0.000982736108455998,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.021386311081148527,
+          "0 pi": 0.001365873549327663,
+          "0 pi pi 0": 2.9025796676196134e-05,
+          "0 pi, offset": 0.00013327932950103375,
+          "0 pi pi 0, offset": 3.4924867536598894e-05,
+          "0 pi 0 pi, offset": 0.0002592573262700374,
+          "uniform": 0.001044925328276396
+        },
+        "starting with the smaller size": {
+          "none": 0.02137053178391767,
+          "0 pi": 0.0013506149120875916,
+          "0 pi pi 0": 3.112259443741401e-05,
+          "0 pi, offset": 0.0001321753200958366,
+          "0 pi pi 0, offset": 3.4809800213567763e-05,
+          "0 pi 0 pi, offset": 0.0002564561915926527,
+          "uniform": 0.0010433188730543282
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.021377642261939975,
+          "theta = pi": 2.7074969501842745e-05,
+          "largest": 0.021377642261939975,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.0010320749221091193
+        },
+        "0 pi": {
+          "static": 2.7074969501842745e-05,
+          "theta = pi": 0.02137764226193998,
+          "largest": 0.02137764226193998,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.001032074922109115
+        },
+        "0 pi pi 0": {
+          "static": 2.4918801876418033e-05,
+          "theta = pi": 8.459599900101987e-05,
+          "largest": 0.010735841575067146,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.001033544484232867
+        },
+        "0 pi, offset": {
+          "static": 3.1985606093361426e-05,
+          "theta = pi": 0.0019556626267134888,
+          "largest": 0.0019556626267134888,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0009850675011659705
+        },
+        "0 pi pi 0, offset": {
+          "static": 2.678163739400118e-05,
+          "theta = pi": 0.00012996851465640105,
+          "largest": 0.0022630142348295983,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.000990636965457672
+        },
+        "0 pi 0 pi, offset": {
+          "static": 3.7269896590144296e-05,
+          "theta = pi": 0.0038337248693727103,
+          "largest": 0.0038337248693727103,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0009890483035569074
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.234375,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.39583333333333304,
+        0.609375
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1571598311067677,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.06645753356488408,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.837302795383317,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.262042641325923,
+        "starting with the smaller size": 0.2633608164393183
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.9603201579892768,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.9452178161507523,
+        "starting with the smaller size": 1.9402728997115615
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 10.924439921042998,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    },
+    "n = 32, kappa = 0.01": {
+      "d / g of the static error": 0.14501005461060598,
+      "uniform": 0.010855548016036175,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.22050940881328054,
+          "0 pi": 0.015105707458050302,
+          "0 pi pi 0": 0.0003225128479147587,
+          "0 pi, offset": 0.0014797222888659806,
+          "0 pi pi 0, offset": 0.00038805324931541377,
+          "0 pi 0 pi, offset": 0.0028763188742140624,
+          "uniform": 0.011538680343481907
+        },
+        "starting with the smaller size": {
+          "none": 0.22033150340224023,
+          "0 pi": 0.014932310610073978,
+          "0 pi pi 0": 0.00034580559285063764,
+          "0 pi, offset": 0.001467436745597747,
+          "0 pi pi 0, offset": 0.0003867767383637749,
+          "0 pi 0 pi, offset": 0.0028451357717827613,
+          "uniform": 0.011520810592286363
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.22041270657871428,
+          "theta = pi": 0.00030079667187607353,
+          "largest": 0.22041270657871428,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.010957813926895231
+        },
+        "0 pi": {
+          "static": 0.00030079667187607353,
+          "theta = pi": 0.2204127065787142,
+          "largest": 0.2204127065787142,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.010957813926895238
+        },
+        "0 pi pi 0": {
+          "static": 0.0002768912628974327,
+          "theta = pi": 0.0009395160332714131,
+          "largest": 0.11479924710734477,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.011219710869743901
+        },
+        "0 pi, offset": {
+          "static": 0.000355381053256997,
+          "theta = pi": 0.021483006791729667,
+          "largest": 0.021483006791729667,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.010851989447646412
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.00029758703667724597,
+          "theta = pi": 0.001443369654960986,
+          "largest": 0.024824095892754822,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.010904523797892736
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.00041406045563206393,
+          "theta = pi": 0.041687048690875146,
+          "largest": 0.041687048690875146,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.010829110472661866
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.234375,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.39583333333333304,
+        0.609375
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1555224151542594,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.06718657536879992,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.8373745137787163,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.262247350219214,
+        "starting with the smaller size": 0.26357302249932746
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.9404662063842688,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.9438234429910466,
+        "starting with the smaller size": 1.9388472997681552
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 10.575168286092929,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    },
+    "n = 32, kappa = 0.03": {
+      "d / g of the static error": 0.14501005461060598,
+      "uniform": 0.09297872230362825,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 1.1766505410093564,
+          "0 pi": 0.13052206335366884,
+          "0 pi pi 0": 0.0029029204602660803,
+          "0 pi, offset": 0.013226403840584003,
+          "0 pi pi 0, offset": 0.0034923982357677134,
+          "0 pi 0 pi, offset": 0.025549571074133175,
+          "uniform": 0.09856471234881978
+        },
+        "starting with the smaller size": {
+          "none": 1.1748186246469232,
+          "0 pi": 0.12881061483797185,
+          "0 pi pi 0": 0.0031121579456550993,
+          "0 pi, offset": 0.013114389261621342,
+          "0 pi pi 0, offset": 0.0034810686456043047,
+          "0 pi 0 pi, offset": 0.025264532475540745,
+          "uniform": 0.09840615544472041
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 1.175706104405897,
+          "theta = pi": 0.0027042972123942754,
+          "largest": 1.175706104405897,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.07256303561344132
+        },
+        "0 pi": {
+          "static": 0.0027042972123943877,
+          "theta = pi": 1.175706104405897,
+          "largest": 1.175706104405897,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.07256303561344135
+        },
+        "0 pi pi 0": {
+          "static": 0.0024932521956824026,
+          "theta = pi": 0.008420956326050364,
+          "largest": 0.7666370501869306,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.0844357729347102
+        },
+        "0 pi, offset": {
+          "static": 0.0031972697885454277,
+          "theta = pi": 0.17613997479022764,
+          "largest": 0.17613997479022764,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.09103892138378078
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.002679323769750363,
+          "theta = pi": 0.012933097663001696,
+          "largest": 0.2013890617185039,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.09092607140168518
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.0037226268218131537,
+          "theta = pi": 0.31803883151091344,
+          "largest": 0.31803883151091344,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.08698741892586746
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.234375,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.39583333333333304,
+        0.609375
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1433467159192365,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.07342511362570737,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.8380036552903156,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.26404745219192616,
+        "starting with the smaller size": 0.26543886841848535
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.805602799078852,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.9317095850148374,
+        "starting with the smaller size": 1.9264741934629195
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 8.245295603045887,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    },
+    "n = 64, kappa = 0.003": {
+      "d / g of the static error": 0.0727189991850328,
+      "uniform": 0.0019667957065765745,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.08367362200495113,
+          "0 pi": 0.00539715797587444,
+          "0 pi pi 0": 2.8747930222286238e-05,
+          "0 pi, offset": 0.0002514908381331763,
+          "0 pi pi 0, offset": 3.09750064719015e-05,
+          "0 pi 0 pi, offset": 0.000500436403399281,
+          "uniform": 0.0020905003296707815
+        },
+        "starting with the smaller size": {
+          "none": 0.08365820915411895,
+          "0 pi": 0.005386554721421294,
+          "0 pi pi 0": 2.960791818039312e-05,
+          "0 pi, offset": 0.00024968541525691667,
+          "0 pi pi 0, offset": 3.093533204671137e-05,
+          "0 pi 0 pi, offset": 0.0004969139958246229,
+          "uniform": 0.002088645977570208
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.08366516765621783,
+          "theta = pi": 2.6628358261485822e-05,
+          "largest": 0.08366516765621783,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.0020393696607859148
+        },
+        "0 pi": {
+          "static": 2.662835826148583e-05,
+          "theta = pi": 0.08366516765621793,
+          "largest": 0.08366516765621793,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.002039369660785934
+        },
+        "0 pi pi 0": {
+          "static": 2.4164089793082564e-05,
+          "theta = pi": 8.275378862677589e-05,
+          "largest": 0.042474792965473226,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.0020577252447055044
+        },
+        "0 pi, offset": {
+          "static": 2.8071206705029066e-05,
+          "theta = pi": 0.003925627556621016,
+          "largest": 0.003925627556621016,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.001967805726119895
+        },
+        "0 pi pi 0, offset": {
+          "static": 2.4481742975960843e-05,
+          "theta = pi": 0.00010359117643261708,
+          "largest": 0.004623707806490575,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.0019728536041310253
+        },
+        "0 pi 0 pi, offset": {
+          "static": 3.166066667490452e-05,
+          "theta = pi": 0.00779798865090401,
+          "largest": 0.00779798865090401,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.0019695487333577766
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.25,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.43229166666666674,
+        0.572916666666667
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1778264085934917,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.02638843724690561,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.8721300524488975,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.12316554631504616,
+        "starting with the smaller size": 0.1238972329035723
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.9864310962846738,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.9898792620599415,
+        "starting with the smaller size": 1.990160279539426
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 21.595935370128146,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    },
+    "n = 64, kappa = 0.01": {
+      "d / g of the static error": 0.0727189991850328,
+      "uniform": 0.021597311945215816,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 0.7036739264434411,
+          "0 pi": 0.058850188725982244,
+          "0 pi pi 0": 0.0003194264043793508,
+          "0 pi, offset": 0.002789930956040322,
+          "0 pi pi 0, offset": 0.0003441829435325137,
+          "0 pi 0 pi, offset": 0.005543287052920946,
+          "uniform": 0.02293968074215983
+        },
+        "starting with the smaller size": {
+          "none": 0.703388421125803,
+          "0 pi": 0.05869598267459832,
+          "0 pi pi 0": 0.00032897981170307874,
+          "0 pi, offset": 0.002769850522932866,
+          "0 pi pi 0, offset": 0.0003437425297756209,
+          "0 pi 0 pi, offset": 0.0055040985476326985,
+          "uniform": 0.02291907617295508
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 0.7035260244212005,
+          "theta = pi": 0.0002958354170604598,
+          "largest": 0.7035260244212005,
+          "largest at |theta|/pi": 0.0,
+          "average over theta": 0.019204880989722884
+        },
+        "0 pi": {
+          "static": 0.0002958354170604354,
+          "theta = pi": 0.7035260244212005,
+          "largest": 0.7035260244212005,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.019204880989722967
+        },
+        "0 pi pi 0": {
+          "static": 0.0002685075107208374,
+          "theta = pi": 0.0009190626382114381,
+          "largest": 0.4080846473487395,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.020937700927515627
+        },
+        "0 pi, offset": {
+          "static": 0.00031190513925658284,
+          "theta = pi": 0.04261907907048237,
+          "largest": 0.04261907907048237,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.021487389742983937
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.00027203819093526716,
+          "theta = pi": 0.001150788100794528,
+          "largest": 0.05001668907998187,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.021492117993163317
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.00035177162444998355,
+          "theta = pi": 0.08288559562023162,
+          "largest": 0.08288559562023162,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.021224930284576077
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.25,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.43229166666666674,
+        0.572916666666667
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1735750788341888,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.027001712047587497,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.8721824577294961,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.12336611513175358,
+        "starting with the smaller size": 0.12410147296022599
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.9448002497463048,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.9868904070616833,
+        "starting with the smaller size": 1.9871464189355112
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 18.895159193139193,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    },
+    "n = 64, kappa = 0.03": {
+      "d / g of the static error": 0.0727189991850328,
+      "uniform": 0.1765727241599584,
+      "alternating size": {
+        "starting with the larger size": {
+          "none": 1.6137368214895775,
+          "0 pi": 0.4523614789103543,
+          "0 pi pi 0": 0.002875218516412756,
+          "0 pi, offset": 0.024765292325109566,
+          "0 pi pi 0, offset": 0.003098912364899929,
+          "0 pi 0 pi, offset": 0.04859879927967626,
+          "uniform": 0.18654619721745805
+        },
+        "starting with the smaller size": {
+          "none": 1.6105519392261156,
+          "0 pi": 0.4502392305028641,
+          "0 pi pi 0": 0.0029610393553236563,
+          "0 pi, offset": 0.024583126779968382,
+          "0 pi pi 0, offset": 0.0030949812742827477,
+          "0 pi 0 pi, offset": 0.048234951429181674,
+          "uniform": 0.18636837043803478
+        }
+      },
+      "laws": {
+        "none": {
+          "static": 1.6121358744204337,
+          "theta = pi": 0.002659732325113532,
+          "largest": 1.7149717613854096,
+          "largest at |theta|/pi": 0.005208333333333037,
+          "average over theta": 0.08567464261208095
+        },
+        "0 pi": {
+          "static": 0.002659732325113887,
+          "theta = pi": 1.6121358744204335,
+          "largest": 1.7149717613854065,
+          "largest at |theta|/pi": 0.9947916666666665,
+          "average over theta": 0.085674642612081
+        },
+        "0 pi pi 0": {
+          "static": 0.002417951903936232,
+          "theta = pi": 0.00823810701311602,
+          "largest": 1.515825125079689,
+          "largest at |theta|/pi": 0.5,
+          "average over theta": 0.1152259985246648
+        },
+        "0 pi, offset": {
+          "static": 0.002807362270304979,
+          "theta = pi": 0.32178237787051667,
+          "largest": 0.32178237787051667,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.1691372303217824
+        },
+        "0 pi pi 0, offset": {
+          "static": 0.0024498226119414584,
+          "theta = pi": 0.010339139420592534,
+          "largest": 0.3687142645883289,
+          "largest at |theta|/pi": 0.609375,
+          "average over theta": 0.16658573620866965
+        },
+        "0 pi 0 pi, offset": {
+          "static": 0.003164864803150934,
+          "theta = pi": 0.547855034509594,
+          "largest": 0.547855034509594,
+          "largest at |theta|/pi": 1.0,
+          "average over theta": 0.15415421030753104
+        }
+      },
+      "with offset, 0 pi pi 0 not below 0 pi for |theta|/pi in": [
+        0.25,
+        0.744791666666667
+      ],
+      "with offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.36979166666666674,
+        0.822916666666667
+      ],
+      "with offset, 0 pi not below uniform for |theta|/pi in": [
+        0.5,
+        1.0
+      ],
+      "without offset, 0 pi pi 0 not below uniform for |theta|/pi in": [
+        0.43229166666666674,
+        0.572916666666667
+      ],
+      "largest, 0 pi pi 0 over 0 pi, with offset": 1.1458497728446067,
+      "theta = pi, 0 pi pi 0 over 0 pi, with offset": 0.032130844109657684,
+      "static, 0 pi pi 0 over 0 pi, with offset": 0.872642137373785,
+      "alternating size, 0 pi pi 0 over 0 pi, with offset": {
+        "starting with the larger size": 0.12513126532966207,
+        "starting with the smaller size": 0.12589860118220195
+      },
+      "theta = pi, 0 pi 0 pi over 0 pi, with offset": 1.7025638201046787,
+      "alternating size, 0 pi 0 pi over 0 pi, with offset": {
+        "starting with the larger size": 1.962375353445833,
+        "starting with the smaller size": 1.9621162051885945
+      },
+      "largest without offset, 0 pi pi 0 over uniform": 8.584707135777625,
+      "below 0 pi for |theta| <= 0.2 pi and >= 0.8 pi": true
+    }
+  },
+  "part 3": {
+    "0 pi": 1.6702823346648188e-07,
+    "0 pi, signs follow the order": 1.6928570278906818e-07,
+    "0 pi pi 0": 2.00599916233557e-07,
+    "0 pi pi 0, signs follow the order": 8.471427701550738e-07,
+    "0 pi 0 pi": 8.046057953237096e-07,
+    "0 pi 0 pi, signs follow the order": 8.471427701550738e-07
+  },
+  "part 4": {
+    "0 pi pi 0": {
+      "tests": 576,
+      "violations": 0,
+      "repeated with converged norms": 10,
+      "max cycle / bound": 0.9979924698586006,
+      "max sequence / bound": 0.9959890025447736
+    },
+    "random orders": {
+      "tests": 1728,
+      "violations": 0,
+      "repeated with converged norms": 75,
+      "max cycle / bound": 0.9997302539937915,
+      "max sequence / bound": 0.9984142924529955
+    }
+  },
+  "part 5": {
+    "n": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      88,
+      92,
+      96,
+      100,
+      104,
+      108,
+      112,
+      116,
+      120,
+      124,
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      172,
+      176,
+      180,
+      184,
+      188,
+      192,
+      196,
+      200,
+      204,
+      208,
+      212,
+      216,
+      220,
+      224,
+      228,
+      232,
+      236,
+      240,
+      244,
+      248,
+      252,
+      256,
+      260,
+      264,
+      268,
+      272,
+      276,
+      280,
+      284,
+      288,
+      292,
+      296,
+      300,
+      304,
+      308,
+      312,
+      316,
+      320,
+      324,
+      328,
+      332,
+      336,
+      340,
+      344,
+      348,
+      352,
+      356,
+      360,
+      364,
+      368,
+      372,
+      376,
+      380,
+      384,
+      388,
+      392,
+      396,
+      400,
+      408,
+      452,
+      500,
+      552,
+      608,
+      672,
+      744,
+      820,
+      904,
+      1000,
+      1104,
+      1216,
+      1344,
+      1488,
+      1640,
+      1812,
+      2000,
+      2208,
+      2440,
+      2692,
+      2972,
+      3280,
+      3624,
+      4000
+    ],
+    "kappa": [
+      0.003,
+      0.004403397802866209,
+      0.006463304070095649,
+      0.009486832980505141,
+      0.013924766500838338,
+      0.020438762071738833,
+      0.03
+    ],
+    "A": {
+      "min_n D": {
+        "0 pi": [
+          2.4269884202265036e-05,
+          5.197251412192275e-05,
+          0.00011165749436335049,
+          0.00024025170470632793,
+          0.0005173311464744809,
+          0.0011144270153698045,
+          0.0024015058576696497
+        ],
+        "0 pi pi 0": [
+          2.420232756652651e-05,
+          5.182697413664193e-05,
+          0.0001113439645213495,
+          0.00023957634775132567,
+          0.0005158767003554667,
+          0.0011112961336169395,
+          0.0023947727663962753
+        ]
+      },
+      "n of the minimum": {
+        "0 pi": [
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000
+        ],
+        "0 pi pi 0": [
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000
+        ]
+      },
+      "exponent": {
+        "0 pi": 1.9960037995400983,
+        "0 pi pi 0": 1.9959961414230605
+      },
+      "0 pi pi 0 over 0 pi": [
+        0.9972164417771625,
+        0.9971996739480526,
+        0.997192039425668,
+        0.9971889608199542,
+        0.9971885587617797,
+        0.9971905905818103,
+        0.9971963044554436
+      ]
+    },
+    "B": {
+      "min_n D": {
+        "0 pi": [
+          0.014406879160610307,
+          0.018257798505357005,
+          0.024461905790929345,
+          0.03169329820388911,
+          0.039840214720111636,
+          0.05651500010343913,
+          0.0703417648554202
+        ],
+        "0 pi pi 0": [
+          0.014399974125101907,
+          0.01825083169483399,
+          0.02443540922207091,
+          0.031668141901792596,
+          0.039729561320389226,
+          0.056261716705517655,
+          0.07051270785518812
+        ]
+      },
+      "n of the minimum": {
+        "0 pi": [
+          20,
+          16,
+          16,
+          12,
+          12,
+          12,
+          8
+        ],
+        "0 pi pi 0": [
+          20,
+          16,
+          16,
+          12,
+          12,
+          12,
+          8
+        ]
+      },
+      "exponent": {
+        "0 pi": 0.6983983002333334,
+        "0 pi pi 0": 0.698286821932995
+      },
+      "0 pi pi 0 over 0 pi": [
+        0.9995207126101759,
+        0.9996184200126336,
+        0.998916823199104,
+        0.9992062579938926,
+        0.9972225701969786,
+        0.9955182978420262,
+        1.002430177862601
+      ]
+    }
+  }
+}

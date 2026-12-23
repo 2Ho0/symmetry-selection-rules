@@ -1,0 +1,23 @@
+{
+ "d<g boundary theta/pi": 0.3280957053283208,
+ "d/g at 0.33 pi": 1.005039994321059,
+ "sup cycle/uniform for |theta| < boundary": 0.4923805618107622,
+ "cycle/uniform at 0.33 pi": 0.4974663058743759,
+ "none = uniform at theta/pi": [
+  0.14341159874406761
+ ],
+ "none = cycle at theta/pi": [
+  0.2147529741159764
+ ],
+ "alternating = cycle at theta/pi": [
+  0.8884028058099548
+ ],
+ "time-symmetric = M2 at theta/pi": [
+  0.23417271524317623,
+  0.747515761330123
+ ],
+ "integer n minimizing the bound, error A, kappa index 3": {
+  "none": 15,
+  "uniform": 47
+ }
+}

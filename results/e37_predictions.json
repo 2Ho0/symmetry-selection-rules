@@ -1,0 +1,222 @@
+{
+ "models": {
+  "gate": null,
+  "czz": {
+   "kind": "czz",
+   "rad": 0.05
+  },
+  "sx": {
+   "kind": "sx",
+   "rad": 0.02
+  },
+  "cphase": {
+   "kind": "cphase",
+   "rad": 0.05
+  }
+ },
+ "ideal": {
+  "plain D_odd(2th1)": 0.0,
+  "plain D_even(2th1)": 0.119,
+  "plain H1a rule": true,
+  "plain D_odd tilt(th1)": 0.0468,
+  "plain S5": 0.0,
+  "plain L0": {
+   "n=8 s2=0": 0.0,
+   "n=16 s2=0": 0.0,
+   "n=16 s2=6.4": 0.0
+  },
+  "twirl D_odd(2th1)": 0.0,
+  "twirl D_even(2th1)": 0.119,
+  "twirl H1a rule": true,
+  "twirl D_odd tilt(th1)": 0.0468,
+  "twirl S5": 0.0,
+  "twirl L0": {
+   "n=8 s2=0": 0.0,
+   "n=16 s2=0": 0.0,
+   "n=16 s2=6.4": 0.0
+  },
+  "twirl R(6.4)": 0.1337,
+  "twirl D_even(0) n=16": 0.3242,
+  "twirl R_eps(6.4)": 1.0,
+  "twirl D_eps(0)": 0.3817,
+  "twirl R(1.6)": 0.2558,
+  "twirl R_ms(6.4)": 0.1213,
+  "twirl R_zz(6.4)": 0.1015,
+  "ms error": {
+   "plain s2=0.0": 0.0,
+   "plain s2=6.4": 0.0,
+   "twirl s2=0.0": 0.0,
+   "twirl s2=6.4": 0.0,
+   "dephasing gain, plain(0) - plain(6.4)": 0.0,
+   "twirl gain, plain(0) - twirl(0)": 0.0,
+   "twirl(0) - plain(6.4)": 0.0,
+   "twirl(0) - twirl(6.4)": 0.0
+  },
+  "bound tightness max": 0.1743,
+  "bound tightness n=16 s2=6.4 L": 0.1743
+ },
+ "gate": {
+  "plain D_odd(2th1)": 0.0009,
+  "plain D_even(2th1)": 0.0726,
+  "plain H1a rule": true,
+  "plain D_odd tilt(th1)": 0.0288,
+  "plain S5": -0.0,
+  "plain L0": {
+   "n=8 s2=0": 0.2507,
+   "n=16 s2=0": 0.3962,
+   "n=16 s2=6.4": 0.3963
+  },
+  "twirl D_odd(2th1)": -0.0001,
+  "twirl D_even(2th1)": 0.0726,
+  "twirl H1a rule": true,
+  "twirl D_odd tilt(th1)": 0.0283,
+  "twirl S5": 0.0,
+  "twirl L0": {
+   "n=8 s2=0": 0.2507,
+   "n=16 s2=0": 0.3963,
+   "n=16 s2=6.4": 0.3963
+  },
+  "twirl R(6.4)": 0.1318,
+  "twirl D_even(0) n=16": 0.1272,
+  "twirl R_eps(6.4)": 1.0,
+  "twirl D_eps(0)": 0.1818,
+  "twirl R(1.6)": 0.2523,
+  "twirl R_ms(6.4)": 0.1259,
+  "twirl R_zz(6.4)": 0.1112,
+  "ms error": {
+   "plain s2=0.0": 0.3188,
+   "plain s2=6.4": 0.3189,
+   "twirl s2=0.0": 0.3189,
+   "twirl s2=6.4": 0.3189,
+   "dephasing gain, plain(0) - plain(6.4)": -0.0001,
+   "twirl gain, plain(0) - twirl(0)": -0.0001,
+   "twirl(0) - plain(6.4)": -0.0,
+   "twirl(0) - twirl(6.4)": -0.0
+  },
+  "bound tightness max": 0.0788,
+  "bound tightness n=16 s2=6.4 L": 0.0676
+ },
+ "czz": {
+  "plain D_odd(2th1)": -0.0636,
+  "plain D_even(2th1)": 0.0106,
+  "plain H1a rule": false,
+  "plain D_odd tilt(th1)": -0.0294,
+  "plain S5": 0.1163,
+  "plain L0": {
+   "n=8 s2=0": 0.4715,
+   "n=16 s2=0": 0.6179,
+   "n=16 s2=6.4": 0.5016
+  },
+  "twirl D_odd(2th1)": -0.0001,
+  "twirl D_even(2th1)": 0.0495,
+  "twirl H1a rule": true,
+  "twirl D_odd tilt(th1)": 0.0191,
+  "twirl S5": 0.002,
+  "twirl L0": {
+   "n=8 s2=0": 0.3382,
+   "n=16 s2=0": 0.5011,
+   "n=16 s2=6.4": 0.4992
+  },
+  "twirl R(6.4)": 0.1189,
+  "twirl D_even(0) n=16": 0.0655,
+  "twirl R_eps(6.4)": 0.9882,
+  "twirl D_eps(0)": 0.1173,
+  "twirl R(1.6)": 0.2424,
+  "twirl R_ms(6.4)": 0.1239,
+  "twirl R_zz(6.4)": 0.1191,
+  "ms error": {
+   "plain s2=0.0": 0.6221,
+   "plain s2=6.4": 0.4181,
+   "twirl s2=0.0": 0.4118,
+   "twirl s2=6.4": 0.4138,
+   "dephasing gain, plain(0) - plain(6.4)": 0.2039,
+   "twirl gain, plain(0) - twirl(0)": 0.2102,
+   "twirl(0) - plain(6.4)": -0.0063,
+   "twirl(0) - twirl(6.4)": -0.002
+  },
+  "bound tightness max": 0.0537,
+  "bound tightness n=16 s2=6.4 L": 0.034
+ },
+ "sx": {
+  "plain D_odd(2th1)": -0.0025,
+  "plain D_even(2th1)": 0.0754,
+  "plain H1a rule": true,
+  "plain D_odd tilt(th1)": 0.0305,
+  "plain S5": 0.0377,
+  "plain L0": {
+   "n=8 s2=0": 0.2694,
+   "n=16 s2=0": 0.4403,
+   "n=16 s2=6.4": 0.4026
+  },
+  "twirl D_odd(2th1)": -0.0001,
+  "twirl D_even(2th1)": 0.0769,
+  "twirl H1a rule": true,
+  "twirl D_odd tilt(th1)": 0.0286,
+  "twirl S5": 0.0001,
+  "twirl L0": {
+   "n=8 s2=0": 0.2555,
+   "n=16 s2=0": 0.4023,
+   "n=16 s2=6.4": 0.4022
+  },
+  "twirl R(6.4)": 0.1319,
+  "twirl D_even(0) n=16": 0.1348,
+  "twirl R_eps(6.4)": 0.9996,
+  "twirl D_eps(0)": 0.1754,
+  "twirl R(1.6)": 0.252,
+  "twirl R_ms(6.4)": 0.1258,
+  "twirl R_zz(6.4)": 0.1143,
+  "ms error": {
+   "plain s2=0.0": 0.3649,
+   "plain s2=6.4": 0.3331,
+   "twirl s2=0.0": 0.3326,
+   "twirl s2=6.4": 0.3327,
+   "dephasing gain, plain(0) - plain(6.4)": 0.0318,
+   "twirl gain, plain(0) - twirl(0)": 0.0323,
+   "twirl(0) - plain(6.4)": -0.0005,
+   "twirl(0) - twirl(6.4)": -0.0001
+  },
+  "bound tightness max": 0.0836,
+  "bound tightness n=16 s2=6.4 L": 0.0724
+ },
+ "cphase": {
+  "plain D_odd(2th1)": -0.0516,
+  "plain D_even(2th1)": 0.0376,
+  "plain H1a rule": false,
+  "plain D_odd tilt(th1)": -0.0076,
+  "plain S5": 0.1302,
+  "plain L0": {
+   "n=8 s2=0": 0.3302,
+   "n=16 s2=0": 0.5673,
+   "n=16 s2=6.4": 0.4371
+  },
+  "twirl D_odd(2th1)": -0.0001,
+  "twirl D_even(2th1)": 0.0534,
+  "twirl H1a rule": true,
+  "twirl D_odd tilt(th1)": 0.0214,
+  "twirl S5": 0.0003,
+  "twirl L0": {
+   "n=8 s2=0": 0.2791,
+   "n=16 s2=0": 0.4364,
+   "n=16 s2=6.4": 0.4361
+  },
+  "twirl R(6.4)": 0.1387,
+  "twirl D_even(0) n=16": 0.0893,
+  "twirl R_eps(6.4)": 0.9965,
+  "twirl D_eps(0)": 0.184,
+  "twirl R(1.6)": 0.2726,
+  "twirl R_ms(6.4)": 0.1333,
+  "twirl R_zz(6.4)": 0.1212,
+  "ms error": {
+   "plain s2=0.0": 0.4758,
+   "plain s2=6.4": 0.3439,
+   "twirl s2=0.0": 0.3425,
+   "twirl s2=6.4": 0.3435,
+   "dephasing gain, plain(0) - plain(6.4)": 0.132,
+   "twirl gain, plain(0) - twirl(0)": 0.1334,
+   "twirl(0) - plain(6.4)": -0.0014,
+   "twirl(0) - twirl(6.4)": -0.001
+  },
+  "bound tightness max": 0.058,
+  "bound tightness n=16 s2=6.4 L": 0.0524
+ }
+}

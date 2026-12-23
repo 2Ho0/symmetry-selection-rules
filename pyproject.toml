@@ -1,0 +1,13 @@
+[project]
+name = "qerr"
+version = "1.0.0"
+description = "Symmetry selection rules and random phase control in open quantum simulators"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+circuits = ["qiskit", "qiskit-aer", "qiskit-ibm-runtime"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

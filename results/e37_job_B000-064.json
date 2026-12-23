@@ -1,0 +1,123 @@
+{
+ "backend": "ibm_aachen",
+ "line": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "line_rule": "E36 line",
+ "score": 0.009379654030959222,
+ "p2b_worst": 4.318767565791859e-14,
+ "ops": {
+  "(8, 'neel')": {
+   "rz": 638,
+   "sx": 384,
+   "cz": 80,
+   "measure": 6,
+   "x": 3
+  },
+  "(8, 'tilt')": {
+   "rz": 656,
+   "sx": 396,
+   "cz": 80,
+   "measure": 6
+  },
+  "(16, 'neel')": {
+   "rz": 1270,
+   "sx": 768,
+   "cz": 160,
+   "measure": 6,
+   "x": 3
+  }
+ },
+ "calibration": {
+  "backend": "ibm_aachen",
+  "line": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "t1": [
+   0.00019330301233117813,
+   0.0002914514980758633,
+   0.0001849268750484326,
+   0.0002781320786960066,
+   0.00020027243581165628,
+   0.00031941264345615173
+  ],
+  "t2": [
+   0.00027647465531427916,
+   0.00029806106890857504,
+   0.0002580347014775901,
+   0.00046750662608390154,
+   0.0003100167984435936,
+   0.00020320653387587113
+  ],
+  "readout": [
+   0.007080078125,
+   0.0025634765625,
+   0.0035400390625,
+   0.0032958984375,
+   0.0037841796875,
+   0.003173828125
+  ],
+  "cz": {
+   "100-101": 0.0006994762320196024,
+   "101-102": 0.0006968656893689695,
+   "102-103": 0.0013922363395084403,
+   "103-104": 0.0012091628752245176,
+   "104-105": 0.0014756628948376926
+  },
+  "sx": [
+   0.00020427994078021886,
+   0.00010926760541005454,
+   0.0001466182414626772,
+   0.00013925678834702648,
+   0.0003639567289558955,
+   0.0001660067031261215
+  ]
+ },
+ "default_rep_delay": 0.00025,
+ "dt": 4e-09,
+ "shots_per_bound_circuit": 64,
+ "max_execution_time": 120,
+ "label": "B000-064",
+ "instances": [
+  0,
+  64
+ ],
+ "options": "SamplerOptions(_VERSION=2, max_execution_time=120, environment=EnvironmentOptions(log_level='WARNING', job_tags=None, private=False), simulator=SimulatorOptions(noise_model=Unset, seed_simulator=Unset, coupling_map=Unset, basis_gates=Unset), default_shots=Unset, dynamical_decoupling=DynamicalDecouplingOptions(enable=False, sequence_type=Unset, extra_slack_distribution=Unset, scheduling_method=Unset, skip_reset_qubits=Unset), execution=SamplerExecutionOptionsV2(init_qubits=True, rep_delay=Unset, meas_type='classified'), twirling=TwirlingOptions(enable_gates=False, enable_measure=False, num_randomizations=Unset, shots_per_randomization=Unset, strategy=Unset), experimental=Unset)",
+ "job_id": "dcj4s9a3tbvs73cmean0",
+ "submitted": "2026-12-19T18:28:05",
+ "pub_order": [
+  "('twirl', 'tilt', 8, 0.0, -0.02, 0.0)",
+  "('plain', 'neel', 8, 0.0, 0.0, 0.0)",
+  "('twirl', 'neel', 16, 0.0, 0.04, 0.0)",
+  "('plain', 'tilt', 8, 0.0, 0.02, 0.0)",
+  "('twirl', 'tilt', 8, 0.0, 0.02, 0.0)",
+  "('twirl', 'neel', 16, 1.6, 0.04, 0.0)",
+  "('twirl', 'neel', 16, 6.4, -0.04, 0.0)",
+  "('twirl', 'neel', 16, 6.4, 0.0, 0.15)",
+  "('plain', 'neel', 8, 0.0, 0.04, 0.0)",
+  "('twirl', 'neel', 8, 0.0, 0.0, 0.0)",
+  "('twirl', 'neel', 16, 0.0, 0.0, 0.15)",
+  "('twirl', 'neel', 16, 1.6, 0.0, 0.0)",
+  "('twirl', 'neel', 16, 1.6, -0.04, 0.0)",
+  "('plain', 'neel', 16, 6.4, 0.0, 0.0)",
+  "('twirl', 'neel', 16, 6.4, 0.04, 0.0)",
+  "('twirl', 'neel', 8, 0.0, 0.04, 0.0)",
+  "('plain', 'neel', 16, 0.0, 0.0, 0.0)",
+  "('twirl', 'neel', 8, 0.0, -0.04, 0.0)",
+  "('twirl', 'neel', 16, 6.4, 0.0, 0.0)",
+  "('twirl', 'neel', 16, 0.0, 0.0, 0.0)",
+  "('plain', 'tilt', 8, 0.0, -0.02, 0.0)",
+  "('plain', 'neel', 8, 0.0, -0.04, 0.0)",
+  "('twirl', 'neel', 16, 0.0, -0.04, 0.0)"
+ ]
+}

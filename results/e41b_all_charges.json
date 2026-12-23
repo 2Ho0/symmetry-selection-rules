@@ -1,0 +1,53 @@
+{
+  "cases": {
+    "N = 2, M = 2, (b*)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 33,
+      "max cycle / bound": 0.996049126486798,
+      "max sequence / bound": 0.9960116730933027
+    },
+    "N = 2, M = 2, (a)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 49,
+      "max cycle / bound": 0.9946365991188795,
+      "max sequence / bound": 0.9945837506760172
+    },
+    "N = 3, M = 2, (b*)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 17,
+      "max cycle / bound": 0.9940005335274354,
+      "max sequence / bound": 0.9929041810475498
+    },
+    "N = 3, M = 2, (a)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 26,
+      "max cycle / bound": 0.9918978749285488,
+      "max sequence / bound": 0.9908038416174059
+    },
+    "N = 3, M = 3, (b*)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 28,
+      "max cycle / bound": 0.9970198515055521,
+      "max sequence / bound": 0.9970172917620124
+    },
+    "N = 3, M = 3, (a)": {
+      "tests": 768,
+      "violations": 0,
+      "repeated": 12,
+      "max cycle / bound": 0.9904057189949456,
+      "max sequence / bound": 0.9901644383280999
+    }
+  },
+  "tests of (b*)": 2304,
+  "violations of (b*)": 0,
+  "largest ratio of (b*)": 0.9970198515055521,
+  "seeds": [
+    4201,
+    4208
+  ]
+}

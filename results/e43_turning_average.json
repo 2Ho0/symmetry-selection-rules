@@ -1,0 +1,93 @@
+{
+ "rules": {
+  "V1 no violation of statement B": true,
+  "V2 statement A": true,
+  "V3 order of the deviation": true,
+  "V4 example": true
+ },
+ "part 1": {
+  "none": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.09790527401758267
+  },
+  "alternating": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.09790527401758267
+  },
+  "deterministic": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.08419267231288839
+  },
+  "cycle 2": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.05284977679389971
+  },
+  "cycle 3": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.03836381419716558
+  },
+  "walk": {
+   "tests": 360,
+   "violations": 0,
+   "max deviation / bound": 0.03601733749332566
+  }
+ },
+ "tests of part 1": 2160,
+ "part 2": {
+  "none": {
+   "cases": 40.0,
+   "max |average - y_inf|": 8.881784197001252e-16,
+   "smallest (largest error) / |y_inf - y_*|": 1.0150552629502496
+  },
+  "alternating": {
+   "cases": 40.0,
+   "max |average - y_inf|": 1.7763568394002505e-15,
+   "smallest (largest error) / |y_inf - y_*|": 1.0152359447768358
+  },
+  "deterministic": {
+   "cases": 40.0,
+   "max |average - y_inf|": 8.881784197001252e-16,
+   "smallest (largest error) / |y_inf - y_*|": 1.0151545836695863
+  },
+  "cycle 2": {
+   "cases": 40.0,
+   "max |average - y_inf|": 1.7763568394002505e-15,
+   "smallest (largest error) / |y_inf - y_*|": 1.006334382016394
+  },
+  "cycle 3": {
+   "cases": 40.0,
+   "max |average - y_inf|": 8.881784197001252e-16,
+   "smallest (largest error) / |y_inf - y_*|": 1.0062007101758488
+  },
+  "walk": {
+   "cases": 40.0,
+   "max |average - y_inf|": 1.7763568394002505e-15,
+   "smallest (largest error) / |y_inf - y_*|": 1.0064395166182307
+  }
+ },
+ "part 3": {
+  "all charges": {
+   "median ratio": 8.015719140074532,
+   "range": [
+    6.870190098318428,
+    8.204460323881104
+   ]
+  },
+  "charges +-1": {
+   "median ratio": 15.983104453236118,
+   "range": [
+    15.733655536839901,
+    16.01681074539988
+   ]
+  }
+ },
+ "part 4": {
+  "none": 1.962725021620315e-06,
+  "cycle 2": 1.6702823346648188e-07
+ }
+}
