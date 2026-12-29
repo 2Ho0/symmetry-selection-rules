@@ -99,7 +99,7 @@ in the paper.
 
 ## Use of AI
 
-The authors used Claude (Anthropic) to write the code, as stated in the paper.
+The authors used Claude (Anthropic) to write the code.
 
 ## License
 
