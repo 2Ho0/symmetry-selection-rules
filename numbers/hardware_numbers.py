@@ -90,6 +90,17 @@ for o in ("L", "ms", "zz"):
         r = cur["boot"] / base["boot"]
         out[f"ratio {o} {s2}"] = dict(value=cur["value"] / base["value"], lo=q(r)[0], hi=q(r)[1],
                                       lcb95=float(np.quantile(r, 0.05)))
+# variance of the mean over the 64 shots of a sequence, divided by the variance of shot noise alone, after 16 steps without
+# inserted rotation; the four sequences of a group differ by a common shift, so the groups are resampled
+def variance_ratio(c, o):
+    p = c.sum(0) / c.sum()
+    shot = (p @ val[o] ** 2 - (p @ val[o]) ** 2) / 64
+    return (c @ val[o] / 64).var(ddof=1) / shot
+for name, arm, s2 in (("none", "plain", 0.0), ("walk", "plain", 6.4), ("uniform", "twirl", 0.0)):
+    c = raw[K(arm, 16, s2)].reshape(32, 4, D)
+    for o in ("L", "ms"):
+        b = [variance_ratio(c[i].reshape(128, D), o) for i in idx]
+        out[f"variance over shot noise {o} {name}"] = dict(value=float(variance_ratio(c.reshape(128, D), o)), lo=q(b)[0], hi=q(b)[1])
 # errors against the ideal circuit, all shots and postselected
 sector = (PC == 3).astype(float)
 exact = json.load(open(R + "e39_hardware_reanalysis.json"))["ideal m_s and zz at n = 16"]
